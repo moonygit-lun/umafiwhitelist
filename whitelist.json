@@ -41,6 +41,20 @@
       "Owner": true
     }
   },
+  "1997940624": {
+    "Superuma": true,
+    "A-Train": true,
+    "InvincibleFrontier": true,
+    "KJ": true,
+    "InDevelopmentCharacters": true,
+    "Access": {
+      "TabletPermission": true,
+      "SpawnHorse": true
+    },
+    "CommandAccess": {
+      "Owner": true
+    }
+  },
   "3429719545": {
     "Superuma": true,
     "A-Train": true,
